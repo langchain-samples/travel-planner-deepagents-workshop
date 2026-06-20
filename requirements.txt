@@ -218,7 +218,7 @@ urllib3==2.6.3
 uuid-utils==0.14.0
 uvicorn==0.40.0
 validators==0.35.0
-vcrpy==8.1.1
+vcrpy==8.2.1
 watchfiles==1.1.1
 wcmatch==10.1
 wcwidth==0.6.0
