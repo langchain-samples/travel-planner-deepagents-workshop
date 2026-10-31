@@ -104,7 +104,7 @@ langchain-tests==1.1.6
 langchain-text-splitters==1.1.1
 langgraph==1.1.6
 langgraph-api==0.7.28
-langgraph-checkpoint==4.0.0
+langgraph-checkpoint==4.1.1
 langgraph-cli==0.4.26
 langgraph-prebuilt==1.0.10
 langgraph-runtime-inmem==0.24.0
